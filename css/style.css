@@ -1,0 +1,95 @@
+body {
+    margin: 0;
+    font-family: 'Poppins', cursive;
+    scroll-behavior: smooth;
+    color: #2e2e2e;
+
+    background: url("../images/wallpaper.jpg");
+    background-size: cover;
+    background-attachment: fixed;
+}
+
+/* NAVBAR */
+header {
+    display: flex;
+    justify-content: space-between;
+    padding: 15px 30px;
+    background: rgba(255,255,255,0.4);
+    backdrop-filter: blur(10px);
+}
+
+.logo {
+    font-weight: bold;
+    color: #2e7d32;
+}
+
+nav a {
+    margin-left: 15px;
+    text-decoration: none;
+    color: #2e7d32;
+}
+
+.menu-toggle {
+    display: none;
+}
+
+/* HERO */
+.hero {
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+}
+
+.hero h1 {
+    font-size: 60px;
+}
+
+.btn {
+    background: #81c784;
+    padding: 12px 25px;
+    border-radius: 25px;
+    color: white;
+}
+
+/* SECTION */
+section {
+    padding: 60px;
+}
+
+/* CUTE CARD ✨ */
+.card {
+    background: rgba(255,255,255,0.75);
+    border-radius: 20px;
+    padding: 25px;
+    margin: 20px;
+    backdrop-filter: blur(8px);
+    box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+}
+
+/* GRID */
+.grid {
+    display: flex;
+    flex-wrap: wrap;
+}
+
+/* PROFILE */
+.profile-card {
+    display: flex;
+    gap: 30px;
+}
+
+.profile-card img {
+    width: 200px;
+    border-radius: 50%;
+    border: 6px solid #81c784;
+}
+
+/* RESPONSIVE */
+@media (max-width: 768px) {
+    nav { display: none; }
+    nav.active { display: flex; }
+    .menu-toggle { display: block; }
+    .profile-card { flex-direction: column; }
+}
